@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="546.0" prefWidth="884.0" style="-fx-background-color: #2B262D;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetjava.netflix.ActprefADDController">
+  <columnConstraints>
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="301.60003662109375" minWidth="10.0" prefWidth="249.59995117187498" />
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="335.20001220703125" minWidth="10.0" prefWidth="334.39996337890625" />
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="368.00000000000006" minWidth="10.0" prefWidth="296.60003662109375" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints maxHeight="120.60001983642579" minHeight="0.0" prefHeight="29.40000495910644" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="439.9999950408935" minHeight="10.0" prefHeight="439.9999950408935" vgrow="SOMETIMES" />
+    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <AnchorPane prefHeight="423.0" prefWidth="369.0" GridPane.columnIndex="2" GridPane.rowIndex="1">
+         <children>
+            <TableView fx:id="all" layoutX="1.0" onMouseClicked="#getItem" prefHeight="440.0" prefWidth="292.0" style="-fx-background-color: #2B262D;">
+              <columns>
+                <TableColumn fx:id="nameall" prefWidth="157.59985959529877" text="Name" />
+                  <TableColumn fx:id="sall" prefWidth="131.2001953125" text="Surname" />
+              </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+      <Button fx:id="back" mnemonicParsing="false" onAction="#back" prefHeight="34.0" prefWidth="110.0" style="-fx-background-color: #2B262D;" text="Cancel" textFill="#ea1010">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="16.0" />
+         </font>
+      </Button>
+      <GridPane prefHeight="440.0" prefWidth="270.0" style="-fx-background-color: #FAE6B1; -fx-background-radius: 10;" GridPane.rowIndex="1">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="103.59998168945313" minWidth="10.0" prefWidth="47.00001220703125" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="130.60003662109375" minWidth="10.0" prefWidth="92.59998779296875" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="123.99999389648437" minWidth="10.0" prefWidth="111.99999389648437" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints maxHeight="235.00000610351563" minHeight="10.0" prefHeight="27.799997711181646" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="322.40001373291017" minHeight="10.0" prefHeight="201.40000228881837" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="247.19999389648436" minHeight="0.0" prefHeight="42.600018310546886" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="247.19999389648436" minHeight="10.0" prefHeight="30.599981689453102" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="247.19999389648436" minHeight="0.0" prefHeight="36.59998168945316" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="247.19999389648436" minHeight="10.0" prefHeight="36.59998168945316" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="247.19999389648436" minHeight="0.0" prefHeight="0.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="111.60001220703123" minHeight="10.0" prefHeight="111.60001220703123" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button mnemonicParsing="false" onAction="#AddActeurPrincipale" prefHeight="26.0" prefWidth="79.0" text="Add Actor" GridPane.columnIndex="2" GridPane.rowIndex="7" />
+            <Label alignment="CENTER" prefHeight="18.0" prefWidth="80.0" text="Name :" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label fx:id="name" prefHeight="18.0" prefWidth="124.0" text="Label" GridPane.columnIndex="2" GridPane.rowIndex="2">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="27.0" prefWidth="98.0" text="Surname :" GridPane.columnIndex="1" GridPane.rowIndex="3">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label fx:id="Surname" prefHeight="18.0" prefWidth="110.0" text="Label" GridPane.columnIndex="2" GridPane.rowIndex="3">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="18.0" prefWidth="74.0" text="Age :" GridPane.columnIndex="1" GridPane.rowIndex="4">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label fx:id="Age" prefHeight="18.0" prefWidth="118.0" text="Label" GridPane.columnIndex="2" GridPane.rowIndex="4">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" prefHeight="18.0" prefWidth="82.0" text="Email :" GridPane.columnIndex="1" GridPane.rowIndex="5">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label fx:id="email" text="Label" GridPane.columnIndex="2" GridPane.rowIndex="5">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="16.0" />
+               </font>
+            </Label>
+            <Button mnemonicParsing="false" onAction="#remove" prefHeight="26.0" prefWidth="74.0" text="Remove" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+            <ImageView fitHeight="131.0" fitWidth="162.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <image>
+                  <Image url="@../../images/user.png" />
+               </image>
+            </ImageView>
+         </children>
+      </GridPane>
+      <HBox prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="2" GridPane.rowIndex="2">
+         <children>
+            <Button mnemonicParsing="false" onAction="#save" prefHeight="38.0" prefWidth="180.0" style="-fx-background-color: #2B262D;" text="Save" textFill="#d70f0f">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <TableView fx:id="fav" onMouseClicked="#getItem" prefHeight="440.0" prefWidth="327.0" style="-fx-background-color: #2B262D;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+         <columns>
+            <TableColumn fx:id="nameCol1" prefWidth="171.20001828670502" text="Name" />
+            <TableColumn fx:id="SurnameCol1" prefWidth="164.0" text="Surname" />
+         </columns>
+      </TableView>
+      <Label fx:id="messg" contentDisplay="RIGHT" prefHeight="42.0" prefWidth="334.0" textFill="#e40a0a" GridPane.columnIndex="1">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+</GridPane>

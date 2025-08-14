@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="539.0" prefWidth="204.0" style="-fx-background-color: #2B262D; -fx-background-radius: 20;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetjava.netflix.ShowCardUserController">
+   <children>
+      <ImageView fx:id="image" fitHeight="210.0" fitWidth="166.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../OneDrive/Documents/netflix/tvShow/rick%20and%20morty.jpg" />
+         </image>
+         <VBox.margin>
+            <Insets left="30.0" />
+         </VBox.margin>
+         <viewport>
+            <Rectangle2D />
+         </viewport>
+      </ImageView>
+      <Label fx:id="titre" alignment="TOP_CENTER" prefHeight="33.0" prefWidth="201.0" text="Rick And Morty" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="producer" alignment="TOP_CENTER" layoutX="10.0" layoutY="220.0" prefHeight="33.0" prefWidth="201.0" text="Producer" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="18.0" />
+         </font>
+      </Label>
+      <HBox alignment="TOP_CENTER" prefHeight="39.0" prefWidth="202.0">
+         <children>
+            <Label alignment="TOP_CENTER" prefHeight="33.0" prefWidth="113.0" text="Seasons: " textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="22.0" />
+               </font>
+            </Label>
+            <Label fx:id="season" alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" prefHeight="31.0" prefWidth="49.0" text="5" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="22.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <HBox alignment="TOP_CENTER" prefHeight="37.0" prefWidth="195.0">
+         <children>
+            <Label alignment="TOP_CENTER" prefHeight="33.0" prefWidth="113.0" text="Episodes: " textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="22.0" />
+               </font>
+            </Label>
+            <Label fx:id="episode" alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="73.0" text="60" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="22.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <Label fx:id="genre" alignment="TOP_CENTER" prefHeight="33.0" prefWidth="203.0" text="Genre" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="22.0" />
+         </font>
+      </Label>
+      <HBox alignment="TOP_CENTER" prefHeight="33.0" prefWidth="203.0">
+         <children>
+            <Label fx:id="note" alignment="TOP_CENTER" prefHeight="30.0" prefWidth="44.0" text="60" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="22.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin>
+            </Label>
+            <ImageView fitHeight="33.0" fitWidth="31.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/icons8-étoile-96.png" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="32.0" prefWidth="197.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#review" style="-fx-background-color: #2B262D; -fx-border-color: #ffffff; -fx-border-radius: 30;" text="Review" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="22.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../images/icons8-étoile-96.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Button>
+         </children>
+         <VBox.margin>
+            <Insets top="5.0" />
+         </VBox.margin>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="32.0" prefWidth="197.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#comment" style="-fx-background-color: #2B262D; -fx-border-color: #ffffff; -fx-border-radius: 30;" text="Comments" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="22.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../images/icons8-commentaires-100.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets top="5.0" />
+               </HBox.margin>
+            </Button>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="32.0" prefWidth="203.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#cast" style="-fx-background-color: #2B262D; -fx-border-color: #ffffff; -fx-border-radius: 30;" text="Cast" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="22.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../images/icons8-actor-96.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets top="5.0" />
+               </HBox.margin>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>

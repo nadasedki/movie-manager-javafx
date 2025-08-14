@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="180.0" prefWidth="400.0" style="-fx-background-color: #a98761; -fx-background-radius: 20; -fx-border-radius: 20;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetjava.netflix.NotifcardController">
+   <children>
+      <Label fx:id="show" prefHeight="76.0" prefWidth="358.0" text="TV SHOW" textFill="WHITE">
+         <font>
+            <Font name="Berlin Sans FB" size="28.0" />
+         </font>
+      </Label>
+      <HBox prefHeight="87.0" prefWidth="358.0">
+         <children>
+            <Label prefHeight="52.0" prefWidth="158.0" text="Season n°" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="36.0" />
+               </font>
+            </Label>
+            <Label fx:id="numsa" prefHeight="62.0" prefWidth="22.0" text="4" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="27.0" />
+               </font>
+            </Label>
+            <Label prefHeight="52.0" prefWidth="177.0" text=": Episode n°" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="35.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="52.0" prefWidth="51.0">
+               <children>
+                  <Label fx:id="num" text="7" textFill="WHITE">
+                     <font>
+                        <Font name="Berlin Sans FB" size="32.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="75.0" prefWidth="358.0">
+         <children>
+            <Label prefHeight="57.0" prefWidth="359.0" text="published in" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="28.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <Label fx:id="date" alignment="CENTER_RIGHT" prefHeight="48.0" prefWidth="260.0" text="12/02/2022" textFill="WHITE">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="35.0" />
+         </font>
+      </Label>
+   </children>
+</VBox>

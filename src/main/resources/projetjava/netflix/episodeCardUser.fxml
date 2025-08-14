@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="225.0" prefWidth="163.0" style="-fx-background-color: #a98761; -fx-background-radius: 20; -fx-border-radius: 20;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetjava.netflix.episodeUserController">
+   <children>
+      <HBox alignment="CENTER" prefHeight="27.0" prefWidth="173.0">
+         <children>
+            <Label text="Episode n:" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="20.0" />
+               </font>
+            </Label>
+            <Label fx:id="num" text="7" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="20.0" />
+               </font>
+            </Label>
+         </children>
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="32.0" prefWidth="172.0">
+         <children>
+            <Label fx:id="note" text="8" textFill="WHITE">
+               <font>
+                  <Font name="Berlin Sans FB" size="20.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="25.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/icons8-étoile-96.png" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+      <Button alignment="CENTER" mnemonicParsing="false" onAction="#review" prefHeight="38.0" prefWidth="115.0" style="-fx-background-color: #a98761; -fx-border-color: #ffffff; -fx-border-radius: 30;" text="Review" textFill="WHITE">
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/icons8-étoile-96.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+         <VBox.margin>
+            <Insets left="25.0" top="5.0" />
+         </VBox.margin>
+      </Button>
+      <Button layoutX="10.0" layoutY="97.0" mnemonicParsing="false" onAction="#comment" prefHeight="38.0" prefWidth="115.0" style="-fx-background-color: #a98761; -fx-border-color: #ffffff; -fx-border-radius: 30;" text="Comments" textFill="WHITE">
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/icons8-commentaires-100.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+         <VBox.margin>
+            <Insets left="25.0" top="5.0" />
+         </VBox.margin>
+      </Button>
+      <Button layoutX="10.0" layoutY="127.0" mnemonicParsing="false" onAction="#watch" prefHeight="38.0" prefWidth="115.0" style="-fx-background-color: #a98761; -fx-border-color: #ffffff; -fx-border-radius: 30;" text="Watch" textFill="WHITE">
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/icons8-jouer-90.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+         <VBox.margin>
+            <Insets left="25.0" top="5.0" />
+         </VBox.margin>
+      </Button>
+   </children>
+</VBox>

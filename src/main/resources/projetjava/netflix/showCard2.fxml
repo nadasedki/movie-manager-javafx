@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="399.0" prefWidth="201.0" style="-fx-background-color: #FAE6B1; -fx-background-radius: 20;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetjava.netflix.Show2Controller">
+   <children>
+      <ImageView fx:id="image" fitHeight="210.0" fitWidth="166.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../OneDrive/Documents/netflix/tvShow/rick%20and%20morty.jpg" />
+         </image>
+         <VBox.margin>
+            <Insets left="30.0" />
+         </VBox.margin>
+         <viewport>
+            <Rectangle2D />
+         </viewport>
+      </ImageView>
+      <Label fx:id="titre" alignment="TOP_CENTER" prefHeight="33.0" prefWidth="201.0" text="Rick And Morty" textAlignment="CENTER">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="producer" alignment="TOP_CENTER" layoutX="10.0" layoutY="220.0" prefHeight="33.0" prefWidth="201.0" text="Producer" textAlignment="CENTER">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="18.0" />
+         </font>
+      </Label>
+      <HBox prefHeight="39.0" prefWidth="202.0">
+         <children>
+            <Label alignment="TOP_CENTER" prefHeight="33.0" prefWidth="113.0" text="Seasons: " textAlignment="CENTER">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="24.0" />
+               </font>
+            </Label>
+            <Label fx:id="season" alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="64.0" text="5" textAlignment="CENTER">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <HBox prefHeight="37.0" prefWidth="195.0">
+         <children>
+            <Label alignment="TOP_CENTER" prefHeight="33.0" prefWidth="113.0" text="Episodes: " textAlignment="CENTER">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="24.0" />
+               </font>
+            </Label>
+            <Label fx:id="episode" alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="73.0" text="60" textAlignment="CENTER">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <HBox prefHeight="47.0" prefWidth="196.0">
+         <children>
+            <Label fx:id="note" alignment="TOP_CENTER" prefHeight="33.0" prefWidth="69.0" text="60" textAlignment="CENTER">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="24.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin>
+            </Label>
+            <ImageView fitHeight="36.0" fitWidth="49.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/icons8-star-100.png" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+   </children>
+</VBox>

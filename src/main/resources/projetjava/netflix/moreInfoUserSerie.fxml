@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetjava.netflix.SerieMoreInfoController">
+   <top>
+      <HBox prefHeight="62.0" prefWidth="1195.0" style="-fx-background-color: #2B262D;" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#toMain" prefHeight="49.0" prefWidth="273.0" style="-fx-background-color: #2B262D;" text="Main Page" textFill="#ffa101">
+               <font>
+                  <Font name="Berlin Sans FB Bold" size="24.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+               <padding>
+                  <Insets top="10.0" />
+               </padding></Button>
+         </children></HBox>
+   </top>
+   <left>
+      <VBox fx:id="jnab" alignment="TOP_CENTER" prefHeight="531.0" prefWidth="275.0" style="-fx-background-color: #2B262D; -fx-border-color: #2B262D;" BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+         <padding>
+            <Insets left="20.0" top="30.0" />
+         </padding></VBox>
+   </left>
+   <center>
+      <ScrollPane prefHeight="565.0" prefWidth="1000.0" style="-fx-background-color: #333333;" BorderPane.alignment="CENTER">
+         <content>
+            <VBox fx:id="lesSaisons" prefHeight="700.0" prefWidth="911.0" style="-fx-background-color: #2B262D; -fx-border-color: #2B262D;" />
+         </content></ScrollPane>
+   </center>
+</BorderPane>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="635.0" prefWidth="1275.0" style="-fx-background-color: #2B262D;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="projetjava.netflix.RechercheController">
+   <children>
+      <HBox prefHeight="122.0" prefWidth="1281.0">
+         <children>
+            <Label alignment="CENTER" prefHeight="101.0" prefWidth="239.0" text="Search" textAlignment="CENTER" textFill="#f6f2f2">
+               <font>
+                  <Font name="Felix Titling" size="35.0" />
+               </font>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin></Label>
+            <Separator orientation="VERTICAL" prefHeight="200.0" />
+            <TextField fx:id="title" prefHeight="43.0" prefWidth="454.0" promptText="Search" style="-fx-background-color: #1B262D;">
+               <HBox.margin>
+                  <Insets left="10.0" top="30.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Berlin Sans FB" size="24.0" />
+               </font>
+            </TextField>
+            <Button fx:id="btn1" mnemonicParsing="false" onAction="#recherchetitre" style="-fx-background-color: #2B262D;">
+               <HBox.margin>
+                  <Insets left="10.0" top="10.0" />
+               </HBox.margin>
+            </Button>
+            <Separator orientation="VERTICAL" prefHeight="200.0">
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </Separator>
+            <VBox prefHeight="111.0" prefWidth="149.0">
+               <children>
+                  <ComboBox fx:id="genre" prefHeight="26.0" prefWidth="135.0">
+                     <VBox.margin>
+                        <Insets left="10.0" top="25.0" />
+                     </VBox.margin>
+                  </ComboBox>
+                  <RadioButton fx:id="movies" mnemonicParsing="false" selected="true" text="Movies" textFill="#f4f3f3">
+                     <VBox.margin>
+                        <Insets left="20.0" top="10.0" />
+                     </VBox.margin>
+                     <toggleGroup>
+                        <ToggleGroup fx:id="you" />
+                     </toggleGroup>
+                  </RadioButton>
+               </children>
+            </VBox>
+            <VBox prefHeight="111.0" prefWidth="149.0">
+               <children>
+                  <ComboBox fx:id="year" prefHeight="26.0" prefWidth="135.0">
+                     <VBox.margin>
+                        <Insets left="10.0" top="25.0" />
+                     </VBox.margin>
+                  </ComboBox>
+                  <RadioButton fx:id="show" mnemonicParsing="false" text="Tv Shows" textFill="#f4f2f2" toggleGroup="$you">
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </RadioButton>
+               </children>
+            </VBox>
+            <VBox prefHeight="111.0" prefWidth="123.0">
+               <children>
+                  <TextField fx:id="prenom" promptText="Actor's FirstName">
+                     <VBox.margin>
+                        <Insets left="10.0" top="25.0" />
+                     </VBox.margin>
+                  </TextField>
+                  <TextField fx:id="nom" promptText="Actor's LastName">
+                     <VBox.margin>
+                        <Insets left="10.0" top="10.0" />
+                     </VBox.margin>
+                  </TextField>
+               </children>
+            </VBox>
+            <Button fx:id="btn" mnemonicParsing="false" onAction="#rechercher" style="-fx-background-color: #2B262D;">
+               <HBox.margin>
+                  <Insets left="10.0" top="10.0" />
+               </HBox.margin></Button>
+         </children>
+      </HBox>
+      <Separator prefWidth="200.0" />
+      <ScrollPane prefHeight="555.0" prefWidth="1253.0" style="-fx-background-color: #2B262D;">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="576.0" prefWidth="1258.0" style="-fx-background-color: #2B262D;">
+               <children>
+                  <HBox layoutX="-1.0" prefHeight="85.0" prefWidth="1258.0" />
+                  <GridPane fx:id="hehe" layoutX="6.0" layoutY="-3.0" prefHeight="3.0" prefWidth="100.0">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                  </GridPane>
+               </children>
+            </AnchorPane>
+        </content>
+      </ScrollPane>
+   </children>
+</VBox>
